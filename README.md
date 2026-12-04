@@ -94,7 +94,7 @@ Strongly typed languages only + single-layer of abstraction at the heart.
   ([[PDF]](https://github.com/gabyx/technical-markdown-demo/blob/main/docs/output/thesis/Content.pdf),
   [[HTML]](https://gabyx.github.io/technical-markdown-demo/docs/html-package/thesis/Content.html)).
 
-- **[technical-presentation-sdsc](https://github.com/gabyx/technical-presentation-sdsc)**:
+- **[Technical-Presentation](https://github.com/gabyx/technical-presentation)**:
   Fork of `reveal.js` fork with tooling to generate presentations in HTML/PDF
   output. See
   [demo presentation](https://gabyx.github.io/technical-presentation-sdsc) and
