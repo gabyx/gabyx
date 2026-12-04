@@ -43,7 +43,7 @@ Strongly typed languages only + single-layer of abstraction at the heart.
 - **[dotfiles](https://github.com/gabyx/dotfiles)**: My NixOS setup and
   infrastructure.
 
-- **[nvim](https://github.com/gabyx/dotfiles/tree/main/nix/pkgs/nvim-nvf)**: My
+- **[nvim](https://github.com/gabyx/dotfiles/tree/main/components/nix/pkgs/nvim-nvf)**: My
   nvim configuration for my programming setup.
 
 ## Rust
