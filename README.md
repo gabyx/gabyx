@@ -28,12 +28,11 @@ Strongly typed languages only + single-layer of abstraction at the heart.
   tooling and CI setup.
 
 ## Nix
-
-- [**Nix Workshop**](): A small workshop aiming to get you started with a modern
+- [**Nix Workshop**](https://github.com/gabyx/nix-workshop): A small workshop aiming to get you started with a modern
   flake-based Nix configuration setup, exploring Nix, Flakes, NixOS.
   [Slides](https://gabyx.github.io/technical-presentation-sdsc/gh-pages/nix-workshop/part-1)
 
-- [NAT Traversal Exercises](https://github.com/gabyx/nat-traversal): The nice
+- [**NAT Traversal Exercises**](https://github.com/gabyx/nat-traversal): The nice
   article from [Tailscale](https://tailscale.com/blog/how-nat-traversal-works)
   intrigued me into wondering if I can test that with some Rust code + NixOS VM
   tests to simulate such NAT Traversal. 🐙
